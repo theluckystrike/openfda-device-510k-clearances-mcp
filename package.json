@@ -1,0 +1,54 @@
+{
+  "name": "openfda-device-510k-clearances-mcp",
+  "version": "1.0.1",
+  "description": "Live OpenFDA 510(k) premarket medical device clearances, applicant lookups, product code histories, and advisory committee stats over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/openfda-device-510k-clearances-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/openfda-device-510k-clearances-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/openfda-device-510k-clearances-mcp/",
+  "bin": {
+    "openfda-device-510k-clearances-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "openfda",
+    "fda",
+    "510k",
+    "medical-devices",
+    "medtech",
+    "regulatory",
+    "premarket-clearance",
+    "cloudflare-workers"
+  ]
+}

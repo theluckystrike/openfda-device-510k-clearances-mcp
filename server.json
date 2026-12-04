@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/openfda-device-510k-clearances-mcp",
+  "title": "OpenFDA Device 510(k) Clearances MCP",
+  "description": "Live FDA 510(k) premarket medical device clearances, applicants, decision dates, and product codes.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/openfda-device-510k-clearances-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/openfda-device-510k-clearances-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openfda-device-510k-clearances-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
